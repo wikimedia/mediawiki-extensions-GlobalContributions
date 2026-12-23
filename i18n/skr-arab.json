@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"guc-desc": "ورتݨ آلیاں کوں سارے وکیاں وچ ہک ورتݨ آلے دیاں ونگاراں ݙیکھݨ دی اجازت ݙیندے",
+	"guc-form-user": "ورتݨ آلا ناں یا IP پتہ",
+	"guc-invalid-username": "درست کائنی ورتݨ آلا ناں یا IP پتہ ݙتا ڳیا",
+	"globalcontributions": "عالمی ونگاراں",
+	"globalcontributions-legend": "عالمی ونگاراں"
+}
